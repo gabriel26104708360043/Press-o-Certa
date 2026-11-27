@@ -1,0 +1,6 @@
+{
+  "name": "Pressão Certa",
+  "description": "Plataforma educativa de vigilância em saúde sobre hipertensão arterial e diabetes no Brasil, com painel epidemiológico Vigitel/PNS, calculadoras no navegador, busca de UBS (CNES) e orientações oficiais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
